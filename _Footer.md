@@ -3,6 +3,7 @@ Introducción del informe
 Voy a describir paso a paso , cada uno de los procesos de las herramientas que se debe de configurar mi espacio de trabajo como desarrollador tales como: JDK , IDE , GIT y GITHUB
 
 Pasos para usar las herramientas necesarias: 
+
 Creación del usuario de GitHub 
 
 ![11cbd6ff-74bf-41d4-b40e-8ae10bc1d82d](https://github.com/user-attachments/assets/5a8ad603-d002-4e08-a155-0b756a37bdbc)
